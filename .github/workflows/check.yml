@@ -11,3 +11,5 @@ jobs:
           enable-cache: true
       - run: devbox run -- pnpm ci
       - run: devbox run -- pnpm exec biome check
+      - run: docker build --tag sort-keys-cli .
+      - run: echo '{"b":1,"a":2}' | docker run --rm --interactive sort-keys-cli
