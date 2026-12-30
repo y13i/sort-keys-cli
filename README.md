@@ -10,9 +10,9 @@
 > npm install -g @y13i/sort-keys
 > ```
 >
-> | Before | After |
-> | --- | --- |
-> | `npx @y13i/sort-keys-cli` | `npx @y13i/sort-keys` |
+> | Before                       | After                    |
+> | ---------------------------- | ------------------------ |
+> | `npx @y13i/sort-keys-cli`    | `npx @y13i/sort-keys`    |
 > | `ghcr.io/y13i/sort-keys-cli` | `ghcr.io/y13i/sort-keys` |
 
 [![npm version](https://badge.fury.io/js/@y13i%2Fsort-keys-cli.svg)](https://badge.fury.io/js/@y13i%2Fsort-keys-cli)
