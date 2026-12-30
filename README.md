@@ -1,5 +1,20 @@
 # sort-keys-cli
 
+> [!IMPORTANT]
+> This CLI has moved to [`@y13i/sort-keys`](https://github.com/y13i/sort-keys#cli). This repository, the `@y13i/sort-keys-cli` package and the `ghcr.io/y13i/sort-keys-cli` image are no longer updated.
+>
+> The command name and options are the same. To migrate:
+>
+> ```sh
+> npm uninstall -g @y13i/sort-keys-cli
+> npm install -g @y13i/sort-keys
+> ```
+>
+> | Before                       | After                    |
+> | ---------------------------- | ------------------------ |
+> | `npx @y13i/sort-keys-cli`    | `npx @y13i/sort-keys`    |
+> | `ghcr.io/y13i/sort-keys-cli` | `ghcr.io/y13i/sort-keys` |
+
 [![npm version](https://badge.fury.io/js/@y13i%2Fsort-keys-cli.svg)](https://badge.fury.io/js/@y13i%2Fsort-keys-cli)
 
 Sort YAML/JSON keys via STDIN.
